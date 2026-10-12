@@ -109,6 +109,7 @@ let g:syntastic_check_on_open = 1
 let g:syntastic_check_on_wq = 0
 
 " Configuration for slimv
+let $XDG_DATA_DIRS = '/home/barry/.local/share:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg'
 if has("gui_running")
     let g:slimv_swank_cmd = '! xterm -e /home/barry/opt/sbcl/bin/sbcl --load /home/barry/.vim/pack/plugins/start/slimv/slime/start-swank.lisp &'
 else
@@ -121,8 +122,9 @@ endif
 
 " Finally setup up for GUI stuff
 if has("gui_running")
-    set lines=50
+    set lines=40
     set columns=120
+    let guifont=Monospace\ 14
     " set guifont=Menlo-Regular:h13
     " set guifont=Ubuntu\ Mono\ 16
     " Last but not least make it pretty!
