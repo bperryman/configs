@@ -1,0 +1,103 @@
+{
+  "BBLMBuildNumber" : 4,
+  "BBLMColorsSyntax" : true,
+  "BBLMIsCaseSensitive" : true,
+  "BBLMLanguageCode" : "SML ",
+  "BBLMLanguageDescriptionVersion" : 1,
+  "BBLMLanguageDisplayName" : "Standard ML",
+  "BBLMParserModel" : "auto",
+  "BBLMScansFunctions" : true,
+  "BBLMSuffixMap" : [
+    {
+      "BBLMIsSourceKind" : true,
+      "BBLMLanguageSuffix" : ".ML"
+    },
+    {
+      "BBLMIsSourceKind" : true,
+      "BBLMLanguageSuffix" : ".sml"
+    },
+    {
+      "BBLMIsSourceKind" : true,
+      "BBLMLanguageSuffix" : ".sig"
+    }
+  ],
+  "BBLMSymbolRules" : {
+    "FunctionPatterns" : [
+      {
+        "FunctionKind" : "function",
+        "FunctionPattern" : "(?m)^\\s+fun\\s+(?<function_name>[A-Za-z_]\\w*)"
+      },
+      {
+        "FunctionKind" : "ivar",
+        "FunctionPattern" : "(?m)^\\s+val\\s+(?<function_name>[A-Za-z_]\\w*)"
+      }
+    ]
+  },
+  "BBLMSyntaxRules" : {
+    "DelimitedRuns" : [
+      {
+        "EndDelimiter" : "*)",
+        "RunKind" : "com.barebones.bblm.block-comment",
+        "StartDelimiter" : "(*"
+      },
+      {
+        "EndDelimiter" : "\"",
+        "EndsAtLineBreak" : true,
+        "Escape" : "\\",
+        "RunKind" : "com.barebones.bblm.single-string",
+        "StartDelimiter" : "\""
+      }
+    ],
+    "IdentifierAndKeywordCharacterClass" : "01234567890ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz_'",
+    "KeywordGroups" : [
+      {
+        "Keywords" : [
+          "abstype",
+          "and",
+          "andalso",
+          "as",
+          "case",
+          "type",
+          "datatype",
+          "do",
+          "else",
+          "end",
+          "eqtype",
+          "exception",
+          "fn",
+          "fun",
+          "functor",
+          "handle",
+          "include",
+          "infix",
+          "infixr",
+          "local",
+          "nonfix",
+          "op",
+          "open",
+          "orelse",
+          "raise",
+          "rec",
+          "sharing",
+          "sig",
+          "signature",
+          "struct",
+          "structure",
+          "val",
+          "while",
+          "with",
+          "withtype",
+          "of",
+          "let",
+          "in",
+          "if",
+          "then",
+          "else"
+        ],
+        "RunKind" : "com.barebones.bblm.keyword"
+      }
+    ]
+  },
+  "BBLMVersionString" : "1.0",
+  "com.barebones.DocumentType" : "DeclarativeLanguageModule"
+}
