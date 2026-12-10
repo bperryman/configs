@@ -1,5 +1,5 @@
 {
-  "BBLMBuildNumber" : 4,
+  "BBLMBuildNumber" : 6,
   "BBLMColorsSyntax" : true,
   "BBLMIsCaseSensitive" : true,
   "BBLMLanguageCode" : "SML ",
@@ -25,11 +25,23 @@
     "FunctionPatterns" : [
       {
         "FunctionKind" : "function",
-        "FunctionPattern" : "(?m)^\\s+fun\\s+(?<function_name>[A-Za-z_]\\w*)"
+        "FunctionPattern" : "(?m)^\\s*fun\\s+(?<function_name>[A-Za-z_]\\w*)",
+        "NameCapture" : "function_name"
       },
       {
         "FunctionKind" : "ivar",
-        "FunctionPattern" : "(?m)^\\s+val\\s+(?<function_name>[A-Za-z_]\\w*)"
+        "FunctionPattern" : "(?m)^\\s*val\\s+(?<name>[A-Za-z_]\\w*)\\s*=",
+        "NameCapture" : "name"
+      },
+      {
+        "FunctionKind" : "struct",
+        "FunctionPattern" : "(?m)^\\s*structure\\s+(?<struct>[A-Za-z_]\\w*)\\s*:",
+        "NameCapture" : "struct"
+      },
+      {
+        "FunctionKind" : "interface",
+        "FunctionPattern" : "(?m)^\\s*signature\\s+(?<signature>[A-Za-z_]\\w*)\\s*=",
+        "NameCapture" : "signature"
       }
     ]
   },
